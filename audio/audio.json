@@ -1,0 +1,473 @@
+[
+ {
+  "id": "pinguino_1",
+  "file": "pinguino_1.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino numero 1, tempo terminato! Riportate il pinguino alla cassa, grazie!",
+  "numero": 1
+ },
+ {
+  "id": "pinguino_2",
+  "file": "pinguino_2.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino numero 2, tempo terminato! Riportate il pinguino alla cassa, grazie!",
+  "numero": 2
+ },
+ {
+  "id": "pinguino_3",
+  "file": "pinguino_3.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino numero 3, tempo terminato! Riportate il pinguino alla cassa, grazie!",
+  "numero": 3
+ },
+ {
+  "id": "pinguino_4",
+  "file": "pinguino_4.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino numero 4, tempo terminato! Riportate il pinguino alla cassa, grazie!",
+  "numero": 4
+ },
+ {
+  "id": "pinguino_5",
+  "file": "pinguino_5.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino numero 5, tempo terminato! Riportate il pinguino alla cassa, grazie!",
+  "numero": 5
+ },
+ {
+  "id": "pinguino_6",
+  "file": "pinguino_6.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino numero 6, tempo terminato! Riportate il pinguino alla cassa, grazie!",
+  "numero": 6
+ },
+ {
+  "id": "pinguino_7",
+  "file": "pinguino_7.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino numero 7, tempo terminato! Riportate il pinguino alla cassa, grazie!",
+  "numero": 7
+ },
+ {
+  "id": "pinguino_8",
+  "file": "pinguino_8.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino numero 8, tempo terminato! Riportate il pinguino alla cassa, grazie!",
+  "numero": 8
+ },
+ {
+  "id": "pinguino_9",
+  "file": "pinguino_9.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino numero 9, tempo terminato! Riportate il pinguino alla cassa, grazie!",
+  "numero": 9
+ },
+ {
+  "id": "pinguino_10",
+  "file": "pinguino_10.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino numero 10, tempo terminato! Riportate il pinguino alla cassa, grazie!",
+  "numero": 10
+ },
+ {
+  "id": "pinguino_11",
+  "file": "pinguino_11.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino numero 11, tempo terminato! Riportate il pinguino alla cassa, grazie!",
+  "numero": 11
+ },
+ {
+  "id": "pinguino_12",
+  "file": "pinguino_12.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino numero 12, tempo terminato! Riportate il pinguino alla cassa, grazie!",
+  "numero": 12
+ },
+ {
+  "id": "pinguino_13",
+  "file": "pinguino_13.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino numero 13, tempo terminato! Riportate il pinguino alla cassa, grazie!",
+  "numero": 13
+ },
+ {
+  "id": "pinguino_14",
+  "file": "pinguino_14.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino numero 14, tempo terminato! Riportate il pinguino alla cassa, grazie!",
+  "numero": 14
+ },
+ {
+  "id": "pinguino_15",
+  "file": "pinguino_15.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino numero 15, tempo terminato! Riportate il pinguino alla cassa, grazie!",
+  "numero": 15
+ },
+ {
+  "id": "pinguino_sollecito_1",
+  "file": "pinguino_sollecito_1.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino numero 1... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici pinguini sentono la tua mancanza!",
+  "numero": 1
+ },
+ {
+  "id": "pinguino_sollecito_2",
+  "file": "pinguino_sollecito_2.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino numero 2... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici pinguini sentono la tua mancanza!",
+  "numero": 2
+ },
+ {
+  "id": "pinguino_sollecito_3",
+  "file": "pinguino_sollecito_3.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino numero 3... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici pinguini sentono la tua mancanza!",
+  "numero": 3
+ },
+ {
+  "id": "pinguino_sollecito_4",
+  "file": "pinguino_sollecito_4.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino numero 4... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici pinguini sentono la tua mancanza!",
+  "numero": 4
+ },
+ {
+  "id": "pinguino_sollecito_5",
+  "file": "pinguino_sollecito_5.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino numero 5... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici pinguini sentono la tua mancanza!",
+  "numero": 5
+ },
+ {
+  "id": "pinguino_sollecito_6",
+  "file": "pinguino_sollecito_6.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino numero 6... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici pinguini sentono la tua mancanza!",
+  "numero": 6
+ },
+ {
+  "id": "pinguino_sollecito_7",
+  "file": "pinguino_sollecito_7.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino numero 7... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici pinguini sentono la tua mancanza!",
+  "numero": 7
+ },
+ {
+  "id": "pinguino_sollecito_8",
+  "file": "pinguino_sollecito_8.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino numero 8... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici pinguini sentono la tua mancanza!",
+  "numero": 8
+ },
+ {
+  "id": "pinguino_sollecito_9",
+  "file": "pinguino_sollecito_9.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino numero 9... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici pinguini sentono la tua mancanza!",
+  "numero": 9
+ },
+ {
+  "id": "pinguino_sollecito_10",
+  "file": "pinguino_sollecito_10.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino numero 10... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici pinguini sentono la tua mancanza!",
+  "numero": 10
+ },
+ {
+  "id": "pinguino_sollecito_11",
+  "file": "pinguino_sollecito_11.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino numero 11... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici pinguini sentono la tua mancanza!",
+  "numero": 11
+ },
+ {
+  "id": "pinguino_sollecito_12",
+  "file": "pinguino_sollecito_12.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino numero 12... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici pinguini sentono la tua mancanza!",
+  "numero": 12
+ },
+ {
+  "id": "pinguino_sollecito_13",
+  "file": "pinguino_sollecito_13.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino numero 13... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici pinguini sentono la tua mancanza!",
+  "numero": 13
+ },
+ {
+  "id": "pinguino_sollecito_14",
+  "file": "pinguino_sollecito_14.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino numero 14... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici pinguini sentono la tua mancanza!",
+  "numero": 14
+ },
+ {
+  "id": "pinguino_sollecito_15",
+  "file": "pinguino_sollecito_15.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino numero 15... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici pinguini sentono la tua mancanza!",
+  "numero": 15
+ },
+ {
+  "id": "pinguino_ultima_1",
+  "file": "pinguino_ultima_1.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino numero 1, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 1
+ },
+ {
+  "id": "pinguino_ultima_2",
+  "file": "pinguino_ultima_2.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino numero 2, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 2
+ },
+ {
+  "id": "pinguino_ultima_3",
+  "file": "pinguino_ultima_3.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino numero 3, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 3
+ },
+ {
+  "id": "pinguino_ultima_4",
+  "file": "pinguino_ultima_4.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino numero 4, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 4
+ },
+ {
+  "id": "pinguino_ultima_5",
+  "file": "pinguino_ultima_5.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino numero 5, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 5
+ },
+ {
+  "id": "pinguino_ultima_6",
+  "file": "pinguino_ultima_6.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino numero 6, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 6
+ },
+ {
+  "id": "pinguino_ultima_7",
+  "file": "pinguino_ultima_7.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino numero 7, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 7
+ },
+ {
+  "id": "pinguino_ultima_8",
+  "file": "pinguino_ultima_8.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino numero 8, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 8
+ },
+ {
+  "id": "pinguino_ultima_9",
+  "file": "pinguino_ultima_9.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino numero 9, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 9
+ },
+ {
+  "id": "pinguino_ultima_10",
+  "file": "pinguino_ultima_10.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino numero 10, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 10
+ },
+ {
+  "id": "pinguino_ultima_11",
+  "file": "pinguino_ultima_11.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino numero 11, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 11
+ },
+ {
+  "id": "pinguino_ultima_12",
+  "file": "pinguino_ultima_12.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino numero 12, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 12
+ },
+ {
+  "id": "pinguino_ultima_13",
+  "file": "pinguino_ultima_13.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino numero 13, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 13
+ },
+ {
+  "id": "pinguino_ultima_14",
+  "file": "pinguino_ultima_14.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino numero 14, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 14
+ },
+ {
+  "id": "pinguino_ultima_15",
+  "file": "pinguino_ultima_15.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino numero 15, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 15
+ },
+ {
+  "id": "benvenuto",
+  "file": "benvenuto.mp3",
+  "categoria": "annunci",
+  "testo": "Benvenuti all'Àis Park di Trecate! Pattini ai piedi, musica a tutto volume e... buon divertimento a tutti!"
+ },
+ {
+  "id": "apertura",
+  "file": "apertura.mp3",
+  "categoria": "orari",
+  "testo": "La pista è aperta! Si parte: tutti sul ghiaccio!"
+ },
+ {
+  "id": "chiusura_15min",
+  "file": "chiusura_15min.mp3",
+  "categoria": "orari",
+  "testo": "Mancano quindici minuti alla chiusura: godetevi gli ultimi giri!"
+ },
+ {
+  "id": "chiusura_5min",
+  "file": "chiusura_5min.mp3",
+  "categoria": "orari",
+  "testo": "Ultimi cinque minuti sul ghiaccio! Preparatevi a uscire dalla pista."
+ },
+ {
+  "id": "chiusura",
+  "file": "chiusura.mp3",
+  "categoria": "orari",
+  "testo": "La pista è chiusa! Grazie a tutti, vi aspettiamo presto all'Àis Park!"
+ },
+ {
+  "id": "regole",
+  "file": "regole.mp3",
+  "categoria": "annunci",
+  "testo": "Per divertirci tutti in sicurezza: si pattina tutti nello stesso senso, non si corre, non si spinge e niente sgambetti. In pista è vietato fumare e portare cibi e bevande. Grazie!"
+ },
+ {
+  "id": "pulizia_pista",
+  "file": "pulizia_pista.mp3",
+  "categoria": "annunci",
+  "testo": "Attenzione, attenzione! Tra pochi istanti la pista verrà pulita. Fate attenzione alla pala: lasciate passare chi pulisce e pattinate con prudenza. Grazie a tutti!"
+ },
+ {
+  "id": "noleggio_pinguini",
+  "file": "noleggio_pinguini.mp3",
+  "categoria": "annunci",
+  "testo": "Per i più piccoli e per chi è alle prime armi, alla cassa vi aspettano i nostri pinguini: solo tre euro! Si pattina tenendosi a loro, e cadere diventa... quasi impossibile!"
+ },
+ {
+  "id": "tempo_extra",
+  "file": "tempo_extra.mp3",
+  "categoria": "servizi",
+  "testo": "Il tempo vola sul ghiaccio? Nessun problema: alla cassa potete aggiungere quindici minuti con solo un euro!"
+ },
+ {
+  "id": "auguri_natale",
+  "file": "auguri_natale.mp3",
+  "categoria": "feste",
+  "testo": "Tanti auguri di buon Natale da tutti noi dell'Àis Park di Trecate!"
+ },
+ {
+  "id": "auguri_capodanno",
+  "file": "auguri_capodanno.mp3",
+  "categoria": "feste",
+  "testo": "Buon anno a tutti! Il nuovo anno si comincia pattinando!"
+ },
+ {
+  "id": "ultimo_giorno",
+  "file": "ultimo_giorno.mp3",
+  "categoria": "feste",
+  "testo": "Oggi è l'ultimo giorno della pista: grazie di cuore a tutti e arrivederci alla prossima stagione!"
+ },
+ {
+  "id": "passanti_1",
+  "file": "passanti_1.mp3",
+  "categoria": "passanti",
+  "testo": "L'Àis Park di Trecate vi aspetta! Trenta minuti di pattinaggio a soli cinque euro, un'ora intera a sette euro!"
+ },
+ {
+  "id": "passanti_2",
+  "file": "passanti_2.mp3",
+  "categoria": "passanti",
+  "testo": "Quest'inverno regalatevi un giro sul ghiaccio! All'Àis Park il divertimento è per tutta la famiglia, dai più piccoli ai nonni!"
+ },
+ {
+  "id": "passanti_3",
+  "file": "passanti_3.mp3",
+  "categoria": "passanti",
+  "testo": "Pattini ai piedi e via! Sulla pista si scivola, si ride e ci si diverte insieme. Venite a trovarci!"
+ },
+ {
+  "id": "passanti_4",
+  "file": "passanti_4.mp3",
+  "categoria": "passanti",
+  "testo": "Avete mai visto un pinguino pattinare? Da noi sì! Con i nostri pinguini anche i più piccoli imparano a pattinare in un attimo!"
+ },
+ {
+  "id": "passanti_5",
+  "file": "passanti_5.mp3",
+  "categoria": "passanti",
+  "testo": "Il venerdì e il sabato la pista è aperta anche la sera, dalle ventuno alle ventitré! Musica, luci e ghiaccio: vi aspettiamo all'Àis Park!"
+ },
+ {
+  "id": "prezzi",
+  "file": "prezzi.mp3",
+  "categoria": "servizi",
+  "testo": "I prezzi della pista: trenta minuti cinque euro, un'ora sette euro, e ogni quindici minuti in più solo un euro. Il pinguino per i più piccoli costa tre euro!"
+ },
+ {
+  "id": "pausa_pranzo",
+  "file": "pausa_pranzo.mp3",
+  "categoria": "orari",
+  "testo": "La pista chiude per una breve pausa! Riapriamo tra poco: vi aspettiamo!"
+ },
+ {
+  "id": "riapertura_pausa",
+  "file": "riapertura_pausa.mp3",
+  "categoria": "orari",
+  "testo": "Si riparte! La pista è di nuovo aperta: tutti sul ghiaccio!"
+ },
+ {
+  "id": "orari_pista",
+  "file": "orari_pista.mp3",
+  "categoria": "servizi",
+  "testo": "Gli orari della pista: nei giorni feriali dalle quindici alle venti; la domenica e i festivi dalle dieci alle dodici e trenta e dalle quattordici e trenta alle venti. Il venerdì e il sabato si pattina anche la sera, dalle ventuno alle ventitré!"
+ },
+ {
+  "id": "jingle_richiamo",
+  "file": "jingle_richiamo.mp3",
+  "categoria": "jingle",
+  "testo": "Campanellini e carillon (richiamo pinguini)"
+ },
+ {
+  "id": "jingle_annuncio",
+  "file": "jingle_annuncio.mp3",
+  "categoria": "jingle",
+  "testo": "Motivetto da organetto (prima degli annunci)"
+ },
+ {
+  "id": "jingle_chiusura",
+  "file": "jingle_chiusura.mp3",
+  "categoria": "jingle",
+  "testo": "Carillon discendente (chiusura)"
+ },
+ {
+  "id": "ta_da",
+  "file": "ta_da.mp3",
+  "categoria": "jingle",
+  "testo": "Fanfara festosa (apertura e auguri)"
+ },
+ {
+  "id": "sonagli",
+  "file": "sonagli.mp3",
+  "categoria": "jingle",
+  "testo": "Sonagli da slitta natalizi"
+ }
+]
