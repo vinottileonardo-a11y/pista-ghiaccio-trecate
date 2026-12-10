@@ -1,0 +1,68 @@
+{
+ "benvenuto": {
+  "titolo": "Benvenuto all'ICE PARK!",
+  "intro": "Prima volta con questa cassa? In 6 passi sai già tutto:",
+  "passi": [
+   ["Apri la giornata", "All'apertura tocca AVVIA GIORNATA. Se compare TOCCA QUI tocca lo schermo: serve per accendere musica e annunci."],
+   ["Stampante (solo la prima volta)", "Impostazioni → Stampa biglietti → 🔌 Collega stampante USB, poi fai una stampa di prova. Dopo si ricollega da sola."],
+   ["Vendi", "In CASSA tocca cosa vuole il cliente: Ingresso 30 minuti, Ingresso 1 ora, +15 minuti, Pinguino. Si sommano nello SCONTRINO. Tocca i soldi che ti dà (5, 10, 20, 50 € o il tastierino) e vedi il RESTO, poi CONTANTI o POS."],
+   ["Biglietti", "Esce un biglietto per ogni cliente con l'ORA DI USCITA (c'è già qualche minuto in più per mettere i pattini). Il pinguino ha il suo biglietto con l'ora di riconsegna."],
+   ["Hai sbagliato", "Prima di pagare: ✕ SVUOTA. Dopo aver pagato: ↶ ANNULLA ULTIMO SCONTRINO. Ogni annullamento resta scritto nel Resoconto."],
+   ["A fine serata", "Tocca 🌙 CHIUDI GIORNATA, conta i contanti nel cassetto e scrivi la cifra: la cassa ti dice se torna. Poi musica e annunci si fermano da soli."]
+  ],
+  "nota": "Musica e annunci vanno da soli: la musica cambia genere con l'orario e si abbassa durante gli annunci. Il tasto rosso ■ STOP in alto ferma subito tutto. Per un problema tocca 💬 AIUTO."
+ },
+ "pagine": {
+  "oggi": {
+   "titolo": "Cassa · vendere ingressi e pinguini",
+   "punti": [
+    ["Prodotti", "Ogni tocco aggiunge un prodotto allo SCONTRINO. Per 3 persone da 1 ora: tocca 3 volte Ingresso 1 ora."],
+    ["Pinguino", "Tocca PINGUINO e scegli il NUMERO del pinguino che consegni (quelli già fuori sono spenti)."],
+    ["+15 minuti", "Per chi vuole restare di più: si vende da solo, anche dopo."],
+    ["Resto", "Tocca i soldi ricevuti (5, 10, 20, 50 € o il tastierino): il RESTO compare subito. Poi CONTANTI o POS: escono i biglietti."],
+    ["Ingresso adesso", "In alto a sinistra vedi l'ora di uscita che verrà stampata se vendi adesso."],
+    ["Incasso nascosto", "Gli euro non si vedono: tocca l'occhio vicino a INCASSO e compaiono per 10 secondi."],
+    ["Errori", "✕ SVUOTA prima di pagare; ↶ ANNULLA ULTIMO SCONTRINO dopo."]
+   ],
+   "prova": "a fine serata 🌙 CHIUDI GIORNATA: conta i contanti e scrivi la cifra."
+  },
+  "pinguini": {
+   "titolo": "Pinguini · chi è in pista",
+   "punti": [
+    ["Le card", "Ogni pinguino fuori ha la sua card col tempo che resta: azzurro = in pista, giallo = ultimo minuto, rosso = tempo scaduto."],
+    ["Richiamo a voce", "Allo scadere la voce chiama il pinguino PER NUMERO, poi un sollecito."],
+    ["Quando torna", "Tocca la card → RESTITUITO. Lì puoi anche ripetere l'annuncio."],
+    ["In cassa", "Il chip 🐧 in alto nella Cassa dice quanti pinguini sono fuori."]
+   ],
+   "prova": "il pinguino si vende dalla CASSA (tasto PINGUINO), qui si segna solo il ritorno."
+  },
+  "suoni": {
+   "titolo": "Annunci · voce e musica",
+   "punti": [
+    ["Annunci pronti", "Un tocco e parte l'annuncio: benvenuto, regole, pulizia pista, noleggio pinguini, apertura e chiusura, pausa."],
+    ["Annuncio libero", "Scrivi una frase qualsiasi e tocca LEGGI ANNUNCIO: la legge la voce del tablet."],
+    ["Annunci automatici", "Partono da soli durante la giornata (interruttore in alto a destra)."],
+    ["Musica della pista", "È dentro l'app, va anche senza internet. Cambia da sola: tranquilla la mattina e a pranzo, hit dalle 15, disco dalle 18. ⏸ pausa, ⏭ brano dopo."],
+    ["Volume annunci", "Con − e + regoli quanto sono forti gli annunci rispetto alla musica."]
+   ],
+   "prova": "il tasto rosso ■ STOP in alto ferma subito musica e annunci."
+  },
+  "stats": {
+   "titolo": "Resoconto · com'è andata",
+   "punti": [
+    ["Incassi per giorno", "L'incasso di ogni giornata e il totale della stagione."],
+    ["Cartelle", "Statistiche (grafici), Chiusure (soldi contati e differenze), Cronologia, Annullamenti: si aprono toccandole."]
+   ],
+   "prova": "qui si guarda soltanto: non si può cambiare niente per sbaglio."
+  },
+  "imp": {
+   "titolo": "Impostazioni",
+   "punti": [
+    ["Stampa biglietti", "🔌 Collega stampante USB la prima volta, poi la stampante si ricollega da sola."],
+    ["Prezzi, orari e stagione", "Prezzi, pinguini, orari di apertura e giorni speciali."],
+    ["Backup", "Copia di sicurezza degli incassi: fallo ogni tanto."]
+   ],
+   "prova": "se non sei sicuro, non cambiare niente e chiedi con 💬 AIUTO."
+  }
+ }
+}
