@@ -15,6 +15,11 @@
   "fascia": "mattina,pranzo"
  },
  {
+  "file": "mattina_Andy_Williams_It_s_the_Most_Wonderful_Time_of_the_Year_bb65.mp3",
+  "nome": "Andy Williams - It's the Most Wonderful Time of the Year",
+  "fascia": "mattina"
+ },
+ {
   "file": "mattina_Bing_Crosby_White_Christmas_e9e7.mp3",
   "nome": "Bing Crosby - White Christmas",
   "fascia": "mattina,pranzo"
@@ -43,6 +48,16 @@
   "file": "mattina_Eros_Ramazzotti_Se_bastasse_una_canzone_14e6.mp3",
   "nome": "Eros Ramazzotti - Se bastasse una canzone",
   "fascia": "mattina,pranzo"
+ },
+ {
+  "file": "mattina_Frank_Sinatra_Let_It_Snow_Let_It_Snow_Let_It_Snow_c1ae.mp3",
+  "nome": "Frank Sinatra - Let It Snow! Let It Snow! Let It Snow!",
+  "fascia": "mattina"
+ },
+ {
+  "file": "mattina_Gianni_Morandi_Fatti_mandare_dalla_mamma_b5bf.mp3",
+  "nome": "Gianni Morandi - Fatti mandare dalla mamma",
+  "fascia": "mattina"
  },
  {
   "file": "mattina_Gino_Paoli_Sapore_di_sale_20c5.mp3",
@@ -100,9 +115,19 @@
   "fascia": "mattina,pranzo"
  },
  {
+  "file": "mattina_Michael_Buble_Holly_Jolly_Christmas_6624.mp3",
+  "nome": "Michael Bublé - Holly Jolly Christmas",
+  "fascia": "mattina"
+ },
+ {
   "file": "mattina_Michael_Buble_It_s_Beginning_To_Look_A_Lot_Like_Christmas_73ae.mp3",
   "nome": "Michael Bublé - It's Beginning To Look A Lot Like Christmas",
   "fascia": "mattina,pranzo"
+ },
+ {
+  "file": "mattina_Nat_King_Cole_The_Christmas_Song_0202.mp3",
+  "nome": "Nat King Cole - The Christmas Song",
+  "fascia": "mattina"
  },
  {
   "file": "mattina_Neil_Diamond_Sweet_Caroline_dbb4.mp3",
@@ -113,6 +138,11 @@
   "file": "mattina_Ricchi_e_Poveri_Mamma_Maria_77a6.mp3",
   "nome": "Ricchi e Poveri - Mamma Maria",
   "fascia": "mattina,pranzo"
+ },
+ {
+  "file": "mattina_Rino_Gaetano_Il_cielo_e_sempre_piu_blu_60a7.mp3",
+  "nome": "Rino Gaetano - Il cielo è sempre più blu",
+  "fascia": "mattina"
  },
  {
   "file": "mattina_Shakin_Stevens_Merry_Christmas_Everyone_8f46.mp3",
@@ -135,13 +165,58 @@
   "fascia": "mattina,pranzo"
  },
  {
+  "file": "pranzo_Bill_Withers_Lovely_Day_9e59.mp3",
+  "nome": "Bill Withers - Lovely Day",
+  "fascia": "pranzo"
+ },
+ {
+  "file": "pranzo_Cesare_Cremonini_Marmellata_25_6d05.mp3",
+  "nome": "Cesare Cremonini - Marmellata #25",
+  "fascia": "pranzo"
+ },
+ {
+  "file": "pranzo_Elvis_Presley_Blue_Christmas_1221.mp3",
+  "nome": "Elvis Presley - Blue Christmas",
+  "fascia": "pranzo"
+ },
+ {
+  "file": "pranzo_Mina_Tintarella_di_luna_ba93.mp3",
+  "nome": "Mina - Tintarella di luna",
+  "fascia": "pranzo"
+ },
+ {
+  "file": "pranzo_Paolo_Conte_Via_con_me_4737.mp3",
+  "nome": "Paolo Conte - Via con me",
+  "fascia": "pranzo"
+ },
+ {
+  "file": "pranzo_Ray_Charles_Hit_the_Road_Jack_2da9.mp3",
+  "nome": "Ray Charles - Hit the Road Jack",
+  "fascia": "pranzo"
+ },
+ {
+  "file": "pomeriggio_Angelina_Mango_La_noia_d5a6.mp3",
+  "nome": "Angelina Mango - La noia",
+  "fascia": "pomeriggio"
+ },
+ {
   "file": "pomeriggio_Annalisa_Mon_Amour_741f.mp3",
   "nome": "Annalisa - Mon Amour",
   "fascia": "pomeriggio"
  },
  {
+  "file": "pomeriggio_Ariana_Grande_Santa_Tell_Me_d3ff.mp3",
+  "nome": "Ariana Grande - Santa Tell Me",
+  "fascia": "pomeriggio"
+ },
+ {
   "file": "pomeriggio_Bobby_Helms_Jingle_Bell_Rock_d543.mp3",
   "nome": "Bobby Helms - Jingle Bell Rock",
+  "fascia": "pomeriggio"
+ },
+ {
+  "file": "pomeriggio_Brenda_Lee_Rockin_Around_The_Christmas_Tree_8dd4.mp3",
+  "nome": "Brenda Lee - Rockin' Around The Christmas Tree",
   "fascia": "pomeriggio"
  },
  {
@@ -157,6 +232,11 @@
  {
   "file": "pomeriggio_Chris_Rea_Driving_Home_For_Christmas_46d9.mp3",
   "nome": "Chris Rea - Driving Home For Christmas",
+  "fascia": "pomeriggio"
+ },
+ {
+  "file": "pomeriggio_Coldplay_Viva_La_Vida_3731.mp3",
+  "nome": "Coldplay - Viva La Vida",
   "fascia": "pomeriggio"
  },
  {
@@ -190,8 +270,18 @@
   "fascia": "pomeriggio"
  },
  {
+  "file": "pomeriggio_Harry_Styles_As_It_Was_b4ba.mp3",
+  "nome": "Harry Styles - As It Was",
+  "fascia": "pomeriggio"
+ },
+ {
   "file": "pomeriggio_Imagine_Dragons_Believer_2c95.mp3",
   "nome": "Imagine Dragons - Believer",
+  "fascia": "pomeriggio"
+ },
+ {
+  "file": "pomeriggio_Jovanotti_L_ombelico_del_mondo_7c57.mp3",
+  "nome": "Jovanotti - L'ombelico del mondo",
   "fascia": "pomeriggio"
  },
  {
@@ -207,6 +297,11 @@
  {
   "file": "pomeriggio_Lou_Bega_Mambo_No_5_A_Little_Bit_of_ff36.mp3",
   "nome": "Lou Bega - Mambo No. 5 (A Little Bit of...)",
+  "fascia": "pomeriggio"
+ },
+ {
+  "file": "pomeriggio_MIKA_Grace_Kelly_186e.mp3",
+  "nome": "MIKA - Grace Kelly",
   "fascia": "pomeriggio"
  },
  {
@@ -240,6 +335,11 @@
   "fascia": "pomeriggio"
  },
  {
+  "file": "pomeriggio_Sabrina_Carpenter_Espresso_73ae.mp3",
+  "nome": "Sabrina Carpenter - Espresso",
+  "fascia": "pomeriggio"
+ },
+ {
   "file": "pomeriggio_Shakira_Waka_Waka_This_Time_For_Africa_f62e.mp3",
   "nome": "Shakira - Waka Waka (This Time For Africa)",
   "fascia": "pomeriggio"
@@ -255,6 +355,11 @@
   "fascia": "pomeriggio"
  },
  {
+  "file": "sera_ABBA_Gimme_Gimme_Gimme_ab54.mp3",
+  "nome": "ABBA - Gimme! Gimme! Gimme!",
+  "fascia": "sera"
+ },
+ {
   "file": "sera_Avicii_Wake_Me_Up_8824.mp3",
   "nome": "Avicii - Wake Me Up",
   "fascia": "sera"
@@ -262,6 +367,16 @@
  {
   "file": "sera_Bee_Gees_Staying_Alive_Audio_2c16.mp3",
   "nome": "Bee Gees - Staying Alive (Audio)",
+  "fascia": "sera"
+ },
+ {
+  "file": "sera_Bob_Sinclar_World_Hold_On_c254.mp3",
+  "nome": "Bob Sinclar - World Hold On",
+  "fascia": "sera"
+ },
+ {
+  "file": "sera_Boney_M_Daddy_Cool_8607.mp3",
+  "nome": "Boney M. - Daddy Cool",
   "fascia": "sera"
  },
  {
@@ -277,6 +392,11 @@
  {
   "file": "sera_Chic_Le_Freak_a235.mp3",
   "nome": "Chic - Le Freak",
+  "fascia": "sera"
+ },
+ {
+  "file": "sera_Corona_The_Rhythm_Of_The_Night_ab31.mp3",
+  "nome": "Corona - The Rhythm Of The Night",
   "fascia": "sera"
  },
  {
@@ -305,6 +425,11 @@
   "fascia": "sera"
  },
  {
+  "file": "sera_Eiffel_65_Blue_Da_Ba_Dee_797e.mp3",
+  "nome": "Eiffel 65 - Blue (Da Ba Dee)",
+  "fascia": "sera"
+ },
+ {
   "file": "sera_GIGI_D_AGOSTINO_L_AMOUR_TOUJOURS_OFFICIAL_VIDEO_7ce7.mp3",
   "nome": "GIGI D'AGOSTINO - L'AMOUR TOUJOURS ( OFFICIAL VIDEO )",
   "fascia": "sera"
@@ -312,6 +437,11 @@
  {
   "file": "sera_Gazebo_I_Like_Chopin_58ca.mp3",
   "nome": "Gazebo - I Like Chopin",
+  "fascia": "sera"
+ },
+ {
+  "file": "sera_Haddaway_What_Is_Love_bf46.mp3",
+  "nome": "Haddaway - What Is Love",
   "fascia": "sera"
  },
  {
@@ -327,6 +457,11 @@
  {
   "file": "sera_Lady_Gaga_Abracadabra_ccc9.mp3",
   "nome": "Lady Gaga - Abracadabra",
+  "fascia": "sera"
+ },
+ {
+  "file": "sera_Madonna_Hung_Up_c17b.mp3",
+  "nome": "Madonna - Hung Up",
   "fascia": "sera"
  },
  {
@@ -352,6 +487,11 @@
  {
   "file": "sera_Umberto_Tozzi_Ti_amo_4e9e.mp3",
   "nome": "Umberto Tozzi - Ti amo",
+  "fascia": "sera"
+ },
+ {
+  "file": "sera_Village_People_YMCA_5285.mp3",
+  "nome": "Village People - YMCA",
   "fascia": "sera"
  }
 ]
