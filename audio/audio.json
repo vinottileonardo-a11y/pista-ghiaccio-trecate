@@ -441,6 +441,12 @@
   "testo": "Gli orari della pista: nei giorni feriali dalle quindici alle venti; la domenica e i festivi dalle dieci alle dodici e trenta e dalle quattordici e trenta alle venti. Il venerdì e il sabato si pattina anche la sera, dalle ventuno alle ventitré!"
  },
  {
+  "id": "vietato_balaustre",
+  "file": "vietato_balaustre.mp3",
+  "categoria": "annunci",
+  "testo": "Attenzione, prego! È severamente vietato sedersi sulle balaustre e lanciare palle di neve. Rispettate le regole della pista, per la sicurezza di tutti. Grazie!"
+ },
+ {
   "id": "jingle_richiamo",
   "file": "jingle_richiamo.mp3",
   "categoria": "jingle",
